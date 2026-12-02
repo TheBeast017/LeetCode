@@ -35,5 +35,5 @@
 	<li><code>-100 &lt;= Node.val &lt;= 100</code></li>
 </ul>
 
-<p>&nbsp;</p>
+<p>&nbsp;</p> 
 <strong>Follow up:</strong> Can you flatten the tree in-place (with <code>O(1)</code> extra space)?
